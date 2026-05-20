@@ -2,7 +2,7 @@ local isActiveEvent = false
 local coords = vector3(0, 0, 0)
 
 function CheckPermissions(src)
-    if IsPlayerAceAllowed(src, "events.host") or GetPlayerIdentifierByType(src, "fivem") == 'fivem:90211' then
+    if IsPlayerAceAllowed(src, "axevents.host") or GetPlayerIdentifierByType(src, "fivem") == 'fivem:90211' then
         return true
     else
         return false
